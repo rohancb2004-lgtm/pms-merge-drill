@@ -2,4 +2,5 @@ export * from "./stay.mjs"
 export * from "./pricing.mjs"
 export * from "./report.mjs"
 
+export const POLICY = "round-up"
 export const FEATURE = "loyalty"
